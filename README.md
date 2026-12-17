@@ -3,17 +3,17 @@
 简洁、可快速浏览的 AI 动态看板。每小时尝试更新；每条动态都标注原始来源、原文链接和可用的发布时间。内容只摘要，不替代原文。
 
 <!-- DASHBOARD:START -->
-**抓取时间：2026-12-16 18:45 UTC**  ·  GitHub 项目搜索窗口：最近 30 天（自 2026-11-16 起）
+**抓取时间：2026-12-17 00:48 UTC**  ·  GitHub 项目搜索窗口：最近 30 天（自 2026-11-17 起）
 
 ### Mac 电脑跑 AI
 
-- [yetone/magpie](https://github.com/yetone/magpie) — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. · ⭐ 49,485（抓取时） · 最近推送：2026-12-16 18:28 UTC · 创建：2026-09-23 16:22 UTC
-- [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) — Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and F · ⭐ 33,531（抓取时） · 最近推送：2026-12-08 09:38 UTC · 创建：2024-12-26 12:52 UTC
-- [jundot/omlx](https://github.com/jundot/omlx) — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar · ⭐ 25,857（抓取时） · 最近推送：2026-12-16 08:47 UTC · 创建：2026-02-13 14:13 UTC
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · ⭐ 16,829（抓取时） · 最近推送：2026-12-16 16:58 UTC · 创建：2026-12-15 00:03 UTC
-- [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS) — 🌐 The browser built for your agents! · ⭐ 14,719（抓取时） · 最近推送：2026-12-16 10:08 UTC · 创建：2025-05-18 16:23 UTC
+- [yetone/magpie](https://github.com/yetone/magpie) — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. · ⭐ 49,505（抓取时） · 最近推送：2026-12-16 23:37 UTC · 创建：2026-09-23 16:22 UTC
+- [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) — Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and F · ⭐ 33,536（抓取时） · 最近推送：2026-12-08 09:38 UTC · 创建：2024-12-26 12:52 UTC
+- [jundot/omlx](https://github.com/jundot/omlx) — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar · ⭐ 25,868（抓取时） · 最近推送：2026-12-16 08:47 UTC · 创建：2026-02-13 14:13 UTC
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · ⭐ 18,398（抓取时） · 最近推送：2026-12-16 21:40 UTC · 创建：2026-12-15 00:03 UTC
+- [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS) — 🌐 The browser built for your agents! · ⭐ 14,719（抓取时） · 最近推送：2026-12-16 23:45 UTC · 创建：2025-05-18 16:23 UTC
 
-来源查询：[GitHub Search API](https://api.github.com/search/repositories?q=macOS+LLM+pushed%3A%3E%3D2026-11-16&sort=stars&order=desc&per_page=5)
+来源查询：[GitHub Search API](https://api.github.com/search/repositories?q=macOS+LLM+pushed%3A%3E%3D2026-11-17&sort=stars&order=desc&per_page=5)
 
 ### 最新 AI 资讯
 
@@ -30,23 +30,23 @@ RSS 来源：[Hugging Face Blog](https://huggingface.co/blog/feed.xml) · [OpenA
 
 ### GitHub 热门开源项目
 
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you · ⭐ 273,478（抓取时） · 最近推送：2026-12-16 18:43 UTC
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. · ⭐ 221,041（抓取时） · 最近推送：2026-12-16 18:22 UTC
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. · ⭐ 214,562（抓取时） · 最近推送：2026-12-14 17:44 UTC
-- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. · ⭐ 188,542（抓取时） · 最近推送：2026-12-16 18:42 UTC
-- [f/prompts.chat](https://github.com/f/prompts.chat) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. · ⭐ 180,150（抓取时） · 最近推送：2026-12-16 08:24 UTC
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you · ⭐ 273,550（抓取时） · 最近推送：2026-12-17 00:46 UTC
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. · ⭐ 221,111（抓取时） · 最近推送：2026-12-17 00:45 UTC
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. · ⭐ 214,721（抓取时） · 最近推送：2026-12-14 17:44 UTC
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. · ⭐ 188,543（抓取时） · 最近推送：2026-12-17 00:37 UTC
+- [f/prompts.chat](https://github.com/f/prompts.chat) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. · ⭐ 180,162（抓取时） · 最近推送：2026-12-16 08:24 UTC
 
-来源查询：[GitHub Search API](https://api.github.com/search/repositories?q=AI+LLM+pushed%3A%3E%3D2026-11-16&sort=stars&order=desc&per_page=5)
+来源查询：[GitHub Search API](https://api.github.com/search/repositories?q=AI+LLM+pushed%3A%3E%3D2026-11-17&sort=stars&order=desc&per_page=5)
 
 ### 热门 Agent / Skills
 
-- [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .agents directory. · ⭐ 349,383（抓取时） · 最近推送：2026-12-16 08:07 UTC
-- [obra/superpowers](https://github.com/obra/superpowers) — An agentic skills framework & software development methodology that works. · ⭐ 339,108（抓取时） · 最近推送：2026-12-15 23:21 UTC
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. · ⭐ 323,859（抓取时） · 最近推送：2026-12-16 02:51 UTC
-- [anthropics/skills](https://github.com/anthropics/skills) — Public repository for Agent Skills · ⭐ 208,682（抓取时） · 最近推送：2026-12-04 17:29 UTC
-- [langgenius/dify](https://github.com/langgenius/dify) — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. · ⭐ 163,162（抓取时） · 最近推送：2026-12-16 16:15 UTC
+- [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .agents directory. · ⭐ 349,599（抓取时） · 最近推送：2026-12-16 08:07 UTC
+- [obra/superpowers](https://github.com/obra/superpowers) — An agentic skills framework & software development methodology that works. · ⭐ 339,208（抓取时） · 最近推送：2026-12-16 18:56 UTC
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. · ⭐ 323,953（抓取时） · 最近推送：2026-12-16 02:51 UTC
+- [anthropics/skills](https://github.com/anthropics/skills) — Public repository for Agent Skills · ⭐ 208,740（抓取时） · 最近推送：2026-12-04 17:29 UTC
+- [langgenius/dify](https://github.com/langgenius/dify) — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. · ⭐ 163,173（抓取时） · 最近推送：2026-12-17 00:47 UTC
 
-来源查询：[GitHub Search API](https://api.github.com/search/repositories?q=agent+skills+pushed%3A%3E%3D2026-11-16&sort=stars&order=desc&per_page=5)
+来源查询：[GitHub Search API](https://api.github.com/search/repositories?q=agent+skills+pushed%3A%3E%3D2026-11-17&sort=stars&order=desc&per_page=5)
 
 ### 数据源状态
 
