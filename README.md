@@ -3,48 +3,48 @@
 简洁、可快速浏览的 AI 动态看板。每小时尝试更新；每条动态都标注原始来源、原文链接和可用的发布时间。内容只摘要，不替代原文。
 
 <!-- DASHBOARD:START -->
-**抓取时间：2026-12-22 18:57 UTC**  ·  GitHub 项目搜索窗口：最近 30 天（自 2026-11-22 起）
+**抓取时间：2026-12-22 23:46 UTC**  ·  GitHub 项目搜索窗口：最近 30 天（自 2026-11-22 起）
 
 ### Mac 电脑跑 AI
 
-- [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) — 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型 · ⭐ 100,900（抓取时） · 最近推送：2026-12-22 16:20 UTC · 创建：2026-09-24 16:17 UTC
-- [yetone/magpie](https://github.com/yetone/magpie) — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. · ⭐ 51,314（抓取时） · 最近推送：2026-12-22 18:50 UTC · 创建：2026-09-23 16:22 UTC
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · ⭐ 39,953（抓取时） · 最近推送：2026-12-22 18:00 UTC · 创建：2026-12-15 00:03 UTC
-- [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) — Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and F · ⭐ 33,634（抓取时） · 最近推送：2026-12-17 16:13 UTC · 创建：2024-12-26 12:52 UTC
-- [jundot/omlx](https://github.com/jundot/omlx) — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar · ⭐ 26,135（抓取时） · 最近推送：2026-12-22 14:18 UTC · 创建：2026-02-13 14:13 UTC
+- [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) — 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型 · ⭐ 100,920（抓取时） · 最近推送：2026-12-22 16:20 UTC · 创建：2026-09-24 16:17 UTC
+- [yetone/magpie](https://github.com/yetone/magpie) — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. · ⭐ 51,331（抓取时） · 最近推送：2026-12-22 23:35 UTC · 创建：2026-09-23 16:22 UTC
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · ⭐ 40,164（抓取时） · 最近推送：2026-12-22 21:45 UTC · 创建：2026-12-15 00:03 UTC
+- [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) — Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and F · ⭐ 33,636（抓取时） · 最近推送：2026-12-17 16:13 UTC · 创建：2024-12-26 12:52 UTC
+- [jundot/omlx](https://github.com/jundot/omlx) — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar · ⭐ 26,139（抓取时） · 最近推送：2026-12-22 14:18 UTC · 创建：2026-02-13 14:13 UTC
 
 来源查询：[GitHub Search API](https://api.github.com/search/repositories?q=macOS+LLM+pushed%3A%3E%3D2026-11-22&sort=stars&order=desc&per_page=5)
 
 ### 最新 AI 资讯
 
+- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) — OpenAI News · 发布：2026-12-22 19:00 UTC — Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
+- [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) — OpenAI News · 发布：2026-12-22 12:00 UTC — OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
 - [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada) — OpenAI News · 发布：2026-12-22 00:00 UTC — OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 发布：2026-12-21 18:12 UTC
 - [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) — Hugging Face Blog · 发布：2026-12-21 17:08 UTC
 - [Introducing OpenAI Voyager](https://openai.com/index/voyager) — OpenAI News · 发布：2026-12-21 14:00 UTC — OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
 - [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) — OpenAI News · 发布：2026-12-21 06:00 UTC — In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
-- [The next generation of game development](https://openai.com/index/next-generation-game-development) — OpenAI News · 发布：2026-12-21 05:44 UTC — OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.
-- [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra) — OpenAI News · 发布：2026-12-21 00:00 UTC — With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) — Hugging Face Blog · 发布：2026-12-18 00:00 UTC
 
 RSS 来源：[Hugging Face Blog](https://huggingface.co/blog/feed.xml) · [OpenAI News](https://openai.com/news/rss.xml)
 
 ### GitHub 热门开源项目
 
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you · ⭐ 275,449（抓取时） · 最近推送：2026-12-22 18:53 UTC
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. · ⭐ 223,029（抓取时） · 最近推送：2026-12-22 17:05 UTC
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. · ⭐ 218,226（抓取时） · 最近推送：2026-12-14 17:44 UTC
-- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. · ⭐ 188,675（抓取时） · 最近推送：2026-12-22 18:53 UTC
-- [f/prompts.chat](https://github.com/f/prompts.chat) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. · ⭐ 180,566（抓取时） · 最近推送：2026-12-22 07:02 UTC
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you · ⭐ 275,498（抓取时） · 最近推送：2026-12-22 23:43 UTC
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. · ⭐ 223,115（抓取时） · 最近推送：2026-12-22 20:56 UTC
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. · ⭐ 218,326（抓取时） · 最近推送：2026-12-14 17:44 UTC
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. · ⭐ 188,683（抓取时） · 最近推送：2026-12-22 23:46 UTC
+- [f/prompts.chat](https://github.com/f/prompts.chat) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. · ⭐ 180,577（抓取时） · 最近推送：2026-12-22 07:02 UTC
 
 来源查询：[GitHub Search API](https://api.github.com/search/repositories?q=AI+LLM+pushed%3A%3E%3D2026-11-22&sort=stars&order=desc&per_page=5)
 
 ### 热门 Agent / Skills
 
-- [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .agents directory. · ⭐ 355,335（抓取时） · 最近推送：2026-12-21 11:32 UTC
-- [obra/superpowers](https://github.com/obra/superpowers) — An agentic skills framework & software development methodology that works. · ⭐ 342,272（抓取时） · 最近推送：2026-12-18 17:52 UTC
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. · ⭐ 326,716（抓取时） · 最近推送：2026-12-22 11:17 UTC
-- [anthropics/skills](https://github.com/anthropics/skills) — Public repository for Agent Skills · ⭐ 210,850（抓取时） · 最近推送：2026-12-22 17:26 UTC
-- [langgenius/dify](https://github.com/langgenius/dify) — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. · ⭐ 163,551（抓取时） · 最近推送：2026-12-22 17:42 UTC
+- [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .agents directory. · ⭐ 355,432（抓取时） · 最近推送：2026-12-21 11:32 UTC
+- [obra/superpowers](https://github.com/obra/superpowers) — An agentic skills framework & software development methodology that works. · ⭐ 342,360（抓取时） · 最近推送：2026-12-18 17:52 UTC
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. · ⭐ 326,857（抓取时） · 最近推送：2026-12-22 11:17 UTC
+- [anthropics/skills](https://github.com/anthropics/skills) — Public repository for Agent Skills · ⭐ 210,921（抓取时） · 最近推送：2026-12-22 19:50 UTC
+- [langgenius/dify](https://github.com/langgenius/dify) — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. · ⭐ 163,555（抓取时） · 最近推送：2026-12-22 23:32 UTC
 
 来源查询：[GitHub Search API](https://api.github.com/search/repositories?q=agent+skills+pushed%3A%3E%3D2026-11-22&sort=stars&order=desc&per_page=5)
 
